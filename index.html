@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zuzana Chlupová — fitness instruktorka a osobní trenérka v Brně. Osobní tréninky, skupinové lekce a tréninkové plány na míru." />
+  <title>Zuzana Chlupová | Osobní trenérka Brno</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGACE ===== -->
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="#hero" class="nav__logo">ZC</a>
+
+      <button class="nav__toggle" aria-label="Otevřít menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#hero">Domů</a></li>
+        <li><a href="#o-mne">O mně</a></li>
+        <li><a href="#sluzby">Služby</a></li>
+        <li><a href="#proc-ja">Proč já</a></li>
+        <li><a href="#reference">Reference</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <a href="#kontakt" class="btn btn--outline nav__cta">Domluvit trénink</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 1) HERO ===== -->
+    <section id="hero" class="hero">
+      <div class="hero__content container">
+        <div class="hero__text">
+          <!-- TEXT K ÚPRAVĚ -->
+          <h1 class="hero__name">Zuzana<br />Chlupová</h1>
+          <!-- TEXT K ÚPRAVĚ -->
+          <p class="hero__subtitle">Fitness instruktorka &amp; osobní trenérka</p>
+          <!-- TEXT K ÚPRAVĚ -->
+          <p class="hero__claim">„Pomůžu ti najít sílu, kondici<br />a radost z pohybu."</p>
+          <a href="#kontakt" class="btn btn--primary hero__cta">Domluvit první trénink</a>
+        </div>
+        <div class="hero__image-wrap">
+          <img
+            src="assets/hero.webp"
+            alt="Zuzana Chlupová — osobní trenérka"
+            class="hero__image"
+            loading="eager"
+            width="600"
+            height="800"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2) O MNĚ ===== -->
+    <section id="o-mne" class="section o-mne">
+      <div class="container o-mne__grid">
+        <div class="o-mne__image-wrap reveal">
+          <img
+            src="assets/o-mne.webp"
+            alt="Zuzana Chlupová při tréninku"
+            class="o-mne__image"
+            loading="lazy"
+            width="560"
+            height="700"
+          />
+        </div>
+        <div class="o-mne__text reveal">
+          <span class="label">O mně</span>
+          <!-- TEXT K ÚPRAVĚ -->
+          <h2>Pohyb je můj způsob života</h2>
+          <!-- TEXT K ÚPRAVĚ -->
+          <p>
+            Cvičení je pro mě životní styl, ne práce. Už řadu let pomáhám ženám i mužům dostat se do formy — bezpečně, s respektem k jejich tělu a tempu. Nevěřím na zázračné dietní zkratky, ale na pravidelnost, správnou techniku a tréninky, které dávají smysl a baví.
+          </p>
+          <!-- TEXT K ÚPRAVĚ -->
+          <p>
+            Ať začínáš od nuly, nebo se chceš posunout dál, najdeme společně cestu, která ti sedne.
+          </p>
+          <a href="#kontakt" class="btn btn--primary">Pojďme na to</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3) SLUŽBY ===== -->
+    <section id="sluzby" class="section sluzby">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Co nabízím</span>
+          <!-- TEXT K ÚPRAVĚ -->
+          <h2>Služby</h2>
+        </div>
+        <div class="sluzby__grid">
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <!-- TEXT K ÚPRAVĚ -->
+            <h3>Osobní trénink 1:1</h3>
+            <!-- TEXT K ÚPRAVĚ -->
+            <p>Individuální vedení šité na míru tvým cílům i aktuální kondici.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <!-- TEXT K ÚPRAVĚ -->
+            <h3>Skupinové lekce</h3>
+            <!-- TEXT K ÚPRAVĚ -->
+            <p>Energií nabité tréninky v partě, u kterých tě cvičení začne bavit.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <!-- TEXT K ÚPRAVĚ -->
+            <h3>Tréninkový plán na míru</h3>
+            <!-- TEXT K ÚPRAVĚ -->
+            <p>Program, který si vezmeš s sebou i mimo posilovnu.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <!-- TEXT K ÚPRAVĚ -->
+            <h3>Výživové poradenství</h3>
+            <!-- TEXT K ÚPRAVĚ -->
+            <p>Jídelníček, který zapadne do tvého běžného dne, ne naopak.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4) PROČ JÁ ===== -->
+    <section id="proc-ja" class="section proc-ja">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Moje přidaná hodnota</span>
+          <!-- TEXT K ÚPRAVĚ -->
+          <h2>Proč trénovat se mnou?</h2>
+        </div>
+        <ul class="proc-ja__list" role="list">
+
+          <li class="proc-ja__item reveal">
+            <span class="proc-ja__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <div>
+              <!-- TEXT K ÚPRAVĚ -->
+              <h3>Individuální přístup</h3>
+              <p>Každý klient je jiný — tréninky navrhuji vždy na míru tvým potřebám, cílům i omezením.</p>
+            </div>
+          </li>
+
+          <li class="proc-ja__item reveal">
+            <span class="proc-ja__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <div>
+              <!-- TEXT K ÚPRAVĚ -->
+              <h3>Správná technika a prevence zranění</h3>
+              <p>Kladu velký důraz na bezpečné provedení každého cviku — aby tě trénink posiloval, ne poškozoval.</p>
+            </div>
+          </li>
+
+          <li class="proc-ja__item reveal">
+            <span class="proc-ja__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </span>
+            <div>
+              <!-- TEXT K ÚPRAVĚ -->
+              <h3>Motivace i mezi tréninky</h3>
+              <p>Nesundám tě z radaru. Jsem tu pro otázky, zpětnou vazbu a podporu i mimo posilovnu.</p>
+            </div>
+          </li>
+
+          <li class="proc-ja__item reveal">
+            <span class="proc-ja__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <div>
+              <!-- TEXT K ÚPRAVĚ -->
+              <h3>Roky praxe, spokojená klientela</h3>
+              <p>Za léta práce se mi podařilo pomoci stovkám klientů — a jejich výsledky mluví za vše.</p>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 5) GALERIE ===== -->
+    <section class="section galerie">
+      <div class="container">
+        <img
+          src="assets/galerie.webp"
+          alt="Zuzana Chlupová — trénink v akci"
+          class="galerie__img reveal"
+          loading="lazy"
+          width="1200"
+          height="600"
+        />
+      </div>
+    </section>
+
+    <!-- ===== 6) REFERENCE ===== -->
+    <section id="reference" class="section reference">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Co říkají klienti</span>
+          <!-- TEXT K ÚPRAVĚ -->
+          <h2>Reference</h2>
+        </div>
+        <div class="reference__grid">
+
+          <blockquote class="testimonial reveal">
+            <!-- TEXT K ÚPRAVĚ — ukázková reference k doplnění -->
+            <p class="testimonial__text">„Zuzka mě dostala do formy, na kterou jsem už nevěřila. Z každého tréninku odcházím nabitá."</p>
+            <footer class="testimonial__author">— Klientka <em>(ukázková reference k doplnění)</em></footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal">
+            <!-- TEXT K ÚPRAVĚ — ukázková reference k doplnění -->
+            <p class="testimonial__text">„Konečně cvičím s technikou a bez bolavých zad. Profesionální a lidský přístup."</p>
+            <footer class="testimonial__author">— Klient <em>(ukázková reference k doplnění)</em></footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7) KONTAKT ===== -->
+    <section id="kontakt" class="section kontakt">
+      <div class="container kontakt__grid">
+
+        <div class="kontakt__info reveal">
+          <span class="label">Pojďme se spojit</span>
+          <!-- TEXT K ÚPRAVĚ -->
+          <h2>Napiš mi</h2>
+          <!-- TEXT K ÚPRAVĚ -->
+          <p>Ráda odpovím na tvé otázky nebo rovnou domluvíme první trénink.</p>
+          <ul class="kontakt__details" role="list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <!-- TEXT K ÚPRAVĚ -->
+              <span>Brno</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <!-- TEXT K ÚPRAVĚ -->
+              <a href="mailto:zuzana.chlupova@protonmail.com">zuzana.chlupova@protonmail.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 10.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17.92z"/></svg>
+              <!-- TEXT K ÚPRAVĚ -->
+              <span>Telefon: <em>(doplnit)</em></span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <!-- TEXT K ÚPRAVĚ -->
+              <span>Instagram: <em>(doplnit)</em></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="kontakt__form-wrap reveal">
+          <!--
+            Formulář používá mailto: odkaz.
+            Pro produkční nasazení doporučujeme napojit na Formspree (https://formspree.io)
+            nebo podobnou službu — stačí změnit action="https://formspree.io/f/XXXXX" a odstranit onsubmit handler.
+          -->
+          <form
+            class="kontakt__form"
+            action="mailto:zuzana.chlupova@protonmail.com"
+            method="POST"
+            enctype="text/plain"
+            onsubmit="return handleFormSubmit(event)"
+            novalidate
+          >
+            <div class="form-group">
+              <label for="jmeno">Jméno</label>
+              <input type="text" id="jmeno" name="jmeno" placeholder="Tvoje jméno" required />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="tvuj@email.cz" required />
+            </div>
+            <div class="form-group">
+              <label for="zprava">Zpráva</label>
+              <textarea id="zprava" name="zprava" rows="5" placeholder="Co tě zajímá nebo co bys chtěl/a probrat?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Napsat Zuzaně</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PATIČKA ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <!-- TEXT K ÚPRAVĚ -->
+      <p>© Zuzana Chlupová <span id="year"></span> · Brno</p>
+      <!-- TEXT K ÚPRAVĚ -->
+      <a href="#" class="footer__ig" aria-label="Instagram Zuzany Chlupové">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Instagram
+      </a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

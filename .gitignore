@@ -1,0 +1,24 @@
+# Systémové soubory
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (pro případ budoucího build toolingu)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Prostředí
+.env
+.env.local
+.env.*.local
+
+# Editory
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Wrangler / Cloudflare
+.wrangler/
