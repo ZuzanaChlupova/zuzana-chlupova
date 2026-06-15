@@ -1,20 +1,25 @@
 /* ===== Navigace — mobilní menu ===== */
 const nav = document.querySelector('.nav');
+const navWrapper = document.querySelector('.nav-wrapper');
 const toggle = document.querySelector('.nav__toggle');
+
+function closeMenu() {
+  nav.classList.remove('is-open');
+  navWrapper?.classList.remove('is-open');
+  toggle?.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
 
 toggle?.addEventListener('click', () => {
   const open = nav.classList.toggle('is-open');
+  navWrapper?.classList.toggle('is-open', open);
   toggle.setAttribute('aria-expanded', String(open));
   document.body.style.overflow = open ? 'hidden' : '';
 });
 
 /* Zavři menu po kliknutí na odkaz */
 document.querySelectorAll('.nav__links a, .nav__cta').forEach(link => {
-  link.addEventListener('click', () => {
-    nav.classList.remove('is-open');
-    toggle?.setAttribute('aria-expanded', 'false');
-    document.body.style.overflow = '';
-  });
+  link.addEventListener('click', closeMenu);
 });
 
 /* ===== Scroll reveal ===== */

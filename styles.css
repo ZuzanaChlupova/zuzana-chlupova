@@ -565,20 +565,27 @@ p { font-size: clamp(0.95rem, 1.5vw, 1.05rem); }
 
   .nav__toggle { display: flex; }
 
-  /* open state */
+  /* nav-wrapper se rozepne přes celou výšku — solid pozadí bez průhlednosti */
+  .nav-wrapper.is-open {
+    bottom: 0;
+    background-color: var(--black);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  /* open state — absolutně uvnitř nav-wrapperu (fixed by řešil backdrop-filter) */
   .nav.is-open .nav__links {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 1.25rem;
-    position: fixed;
-    top: 0;
+    position: absolute;
+    top: 4rem;
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: var(--black-2);
-    padding: 5rem 2rem 2rem;
-    z-index: 99;
+    padding: 2rem;
+    overflow-y: auto;
     pointer-events: all;
   }
 
